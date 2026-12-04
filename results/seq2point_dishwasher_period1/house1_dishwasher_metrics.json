@@ -1,0 +1,103 @@
+{
+  "house": 1,
+  "appliance": "dishwasher",
+  "data": "data/processed/ukdale_fundamental_cleaned_6s.h5",
+  "sample_period_s": 6,
+  "window_samples": 599,
+  "window_seconds": 3588,
+  "rows_loaded": 249701,
+  "max_samples_setting": 0,
+  "row_start": 0,
+  "chronological_split": "64% train / 16% validation / 20% test",
+  "train_end": "2014-12-27 04:13:54+00:00",
+  "validation_end": "2014-12-29 22:39:36+00:00",
+  "test_start": "2014-12-29 22:39:42+00:00",
+  "test_end": "2015-01-02 09:41:42+00:00",
+  "seed": 42,
+  "best_epoch": 3,
+  "best_validation_MSE": 0.23126339169992244,
+  "device": "cpu",
+  "seq2point": {
+    "MAE_W": 0.4791078386349641,
+    "RMSE_W": 0.4838988799463208,
+    "F1": 0.0,
+    "precision": 0.0,
+    "recall": 0.0,
+    "on_threshold_W": 50.0,
+    "SAE_ratio": 0.4753824628259787,
+    "NDE": 0.23369374992205147,
+    "actual_energy_kWh": 0.08309,
+    "predicted_energy_kWh": 0.04359047116378943,
+    "actual_on_samples": 0,
+    "predicted_on_samples": 0,
+    "test_samples": 49821
+  },
+  "single_target_CO": {
+    "states_W": [
+      0.0,
+      13.80731201171875,
+      119.28265380859375,
+      2329.63671875
+    ],
+    "MAE_W": 118.28199143730454,
+    "RMSE_W": 118.28199423541663,
+    "F1": 0.0,
+    "precision": 0.0,
+    "recall": 0.0,
+    "on_threshold_W": 50.0,
+    "SAE_ratio": 118.2036967023298,
+    "NDE": 13962.884319244027,
+    "actual_energy_kWh": 0.08309,
+    "predicted_energy_kWh": 9.904635158996582,
+    "actual_on_samples": 0,
+    "predicted_on_samples": 49821,
+    "test_samples": 49821
+  },
+  "multi_appliance_CO_original_method": {
+    "states_by_appliance_W": {
+      "dishwasher": [
+        0.0,
+        13.80731201171875,
+        119.28271484375,
+        2329.63671875
+      ],
+      "television": [
+        0.0,
+        96.32398223876953,
+        122.11725616455078,
+        1402.5
+      ],
+      "fridge_freezer": [
+        0.0,
+        88.16527557373047,
+        253.53614807128906,
+        1618.25
+      ],
+      "microwave": [
+        0.0,
+        120.9849853515625,
+        1504.7464599609375,
+        2624.916748046875
+      ],
+      "oven": [
+        0.0,
+        3.123015880584717,
+        46.10728454589844,
+        1027.0
+      ]
+    },
+    "MAE_W": 19.705290707333816,
+    "RMSE_W": 40.27871479105234,
+    "F1": 0.0,
+    "precision": 0.0,
+    "recall": 0.0,
+    "on_threshold_W": 50.0,
+    "SAE_ratio": 18.892190964217075,
+    "NDE": 1619.1574150655595,
+    "actual_energy_kWh": 0.08309,
+    "predicted_energy_kWh": 1.652842147216797,
+    "actual_on_samples": 0,
+    "predicted_on_samples": 5490,
+    "test_samples": 49821
+  }
+}
