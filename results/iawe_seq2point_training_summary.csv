@@ -1,0 +1,11 @@
+appliance,approach,source,best_epoch,epochs_run,best_validation_MSE,validation_MSE_before_training
+fridge,Scratch,none,1,5,0.8630078735351563,0.972876171875
+fridge,Fine-tuned,House 5 electric_oven,2,6,0.8472151123046875,0.925228173828125
+air_conditioner_1,Scratch,none,8,12,0.06669677352905273,0.5461097229003906
+air_conditioner_1,Fine-tuned,House 5 washer_dryer,5,9,0.05840305366516113,0.4594279754638672
+computer,Scratch,none,2,6,1.516707421875,1.853968701171875
+computer,Fine-tuned,House 1 fridge_freezer,0,4,1.5431043212890625,1.5431043212890625
+water_filter,Scratch,none,0,4,0.8227008850097656,0.8227008850097656
+water_filter,Fine-tuned,House 2 washing_machine,6,10,0.7877918640136718,0.8220085327148438
+water_motor,Scratch,none,0,4,0.029422560358047484,0.029422560358047484
+water_motor,Fine-tuned,House 2 kettle,0,4,0.032909033393859866,0.032909033393859866
