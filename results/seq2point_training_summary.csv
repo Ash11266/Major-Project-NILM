@@ -1,0 +1,14 @@
+house,appliance,best_epoch,epochs_run,best_validation_MSE_normalized,checkpoint
+1,dishwasher,2,5,0.6857873600959777,../results/seq2point_models/house1_dishwasher.pt
+1,television,3,6,0.5899112523078919,../results/seq2point_models/house1_television.pt
+1,fridge_freezer,10,10,0.1961173784971237,../results/seq2point_models/house1_fridge_freezer.pt
+1,microwave,9,10,1.0480259586334228,../results/seq2point_models/house1_microwave.pt
+1,oven,10,10,4.763693267822266,../results/seq2point_models/house1_oven.pt
+2,kettle,5,8,0.07672696970701218,../results/seq2point_models/house2_kettle.pt
+2,rice_cooker,9,10,1.1053813542366029,../results/seq2point_models/house2_rice_cooker.pt
+2,washing_machine,10,10,0.13404166818261146,../results/seq2point_models/house2_washing_machine.pt
+2,dishwasher,10,10,0.021360197293758394,../results/seq2point_models/house2_dishwasher.pt
+2,fridge,9,10,0.41946289209127424,../results/seq2point_models/house2_fridge.pt
+5,fridge_freezer,10,10,0.1624287153482437,../results/seq2point_models/house5_fridge_freezer.pt
+5,washer_dryer,9,10,0.10121948482990265,../results/seq2point_models/house5_washer_dryer.pt
+5,electric_oven,8,10,0.1379357164591551,../results/seq2point_models/house5_electric_oven.pt
